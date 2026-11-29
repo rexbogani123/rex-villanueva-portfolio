@@ -11,3 +11,7 @@ The portfolio is based on Rex Bogani's CV and includes his work experience, educ
 
 ## Deployment
 Upload `index.html` to the public web root of your PHP-compatible hosting account (commonly `public_html`). No build step or database is required.
+
+The GitHub Pages portfolio is available at:
+
+https://rexbogani123.github.io/rex-villanueva-portfolio/
