@@ -1,0 +1,9 @@
+name = "rex-portfolio-contact"
+main = "worker/index.mjs"
+compatibility_date = "2025-03-08"
+workers_dev = true
+preview_urls = false
+
+[vars]
+CONTACT_ALLOWED_ORIGIN = "https://rexbogani123.github.io"
+CONTACT_RECIPIENT = "rex.bogani91@gmail.com"
