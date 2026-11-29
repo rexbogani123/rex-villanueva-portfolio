@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rex V. Bogani — Software Engineer and Programmer / Analyst III specializing in .NET, C#, PHP, REST APIs, PostgreSQL, and MySQL.">
+  <meta name="theme-color" content="#080d12">
+  <title>Rex V. Bogani — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d12;--panel:#0e171e;--panel2:#111e26;--text:#edf6f7;--muted:#91a4ab;--line:rgba(170,210,215,.13);--teal:#22d3c5;--teal2:#8af3e8;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}
+    .ambient{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 80% 8%,rgba(34,211,197,.11),transparent 32%),radial-gradient(ellipse at 8% 45%,rgba(28,110,122,.10),transparent 35%);}.grid-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13;background-image:linear-gradient(rgba(180,220,220,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(180,220,220,.08) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to bottom,black,transparent 78%)}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.nav{position:sticky;top:0;z-index:20;background:rgba(8,13,18,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.05em;font-size:20px}.brand span{color:var(--teal)}.nav-links{display:flex;gap:30px;align-items:center;color:#b5c4c8;font-size:13px}.nav-links a:hover{color:var(--teal)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:7px;padding:12px 18px;font-weight:800;font-size:13px;transition:.2s}.nav-cta,.btn-primary{background:var(--teal);color:#061314}.nav-cta:hover,.btn-primary:hover{background:var(--teal2);transform:translateY(-2px)}.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;border-radius:6px}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px;padding:90px 0 105px}.eyebrow{font:11px 'DM Mono',monospace;letter-spacing:.17em;text-transform:uppercase;color:var(--teal);display:flex;align-items:center;gap:11px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--teal)}h1{font-size:clamp(48px,7vw,82px);letter-spacing:-.075em;line-height:1.04;margin:24px 0 22px;font-weight:800}h1 .accent{color:var(--teal)}.hero-copy{font-size:17px;color:#a8b8bd;max-width:610px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn-outline{border:1px solid rgba(34,211,197,.45);color:var(--text)}.btn-outline:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px)}.availability{display:flex;align-items:center;gap:10px;color:#a9b9be;font-size:12px;margin-top:32px}.dot{width:8px;height:8px;border-radius:50%;background:#3ce0a1;box-shadow:0 0 14px #3ce0a1}
+    .hero-card{position:relative;border:1px solid rgba(34,211,197,.23);border-radius:16px;background:linear-gradient(145deg,rgba(20,39,47,.94),rgba(10,19,26,.95));padding:28px;box-shadow:0 30px 100px rgba(0,0,0,.35);overflow:hidden}.hero-card:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(34,211,197,.16);border-radius:50%;right:-90px;top:-90px;box-shadow:0 0 0 25px rgba(34,211,197,.025),0 0 0 50px rgba(34,211,197,.02)}.card-top{display:flex;justify-content:space-between;color:#89a0a7;font:11px 'DM Mono',monospace;letter-spacing:.08em}.monogram{width:110px;height:110px;border-radius:22px;display:grid;place-items:center;margin:45px auto 25px;background:linear-gradient(145deg,#1a4d53,#10262e);border:1px solid rgba(34,211,197,.35);font-size:40px;font-weight:800;letter-spacing:-.08em;color:var(--teal);box-shadow:0 0 55px rgba(34,211,197,.12)}.hero-card h2{text-align:center;font-size:21px;letter-spacing:-.04em;margin:0}.hero-card p{text-align:center;color:var(--muted);font-size:12px;margin:7px 0 28px}.code-lines{border-top:1px solid var(--line);padding-top:18px;font:11px/2 'DM Mono',monospace;color:#8ca3aa}.code-lines b{color:var(--teal);font-weight:400}.code-lines span{color:#d7e5e7}
+    section{padding:92px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:38px}.kicker{font:11px 'DM Mono',monospace;letter-spacing:.15em;color:var(--teal);text-transform:uppercase}.section-head h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.065em;line-height:1.1;margin:12px 0 0}.section-intro{max-width:420px;color:var(--muted);font-size:13px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px}.about-copy{color:#aebdc1;font-size:15px}.about-copy p{margin:0 0 18px}.principles{display:grid;grid-template-columns:1fr 1fr;gap:12px}.principle{padding:20px;border:1px solid var(--line);border-radius:9px;background:rgba(15,27,34,.65)}.principle strong{display:block;font-size:14px;margin-bottom:5px}.principle span{font-size:12px;color:var(--muted)}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,rgba(16,29,37,.95),rgba(11,19,25,.95));overflow:hidden;transition:.25s}.project:hover{transform:translateY(-5px);border-color:rgba(34,211,197,.45)}.project-visual{height:190px;padding:22px;position:relative;overflow:hidden;background:linear-gradient(135deg,#122e35,#101820)}.project:nth-child(2) .project-visual{background:linear-gradient(135deg,#1b2b31,#142027)}.project:nth-child(3) .project-visual{background:linear-gradient(135deg,#1a2b3b,#111a28)}.project:nth-child(4) .project-visual{background:linear-gradient(135deg,#173438,#101d25)}.visual-label{font:10px 'DM Mono',monospace;color:var(--teal);letter-spacing:.14em}.mock-window{position:absolute;left:22px;right:22px;bottom:-36px;height:145px;border:1px solid rgba(178,224,222,.2);border-radius:8px 8px 0 0;background:rgba(5,13,18,.78);padding:12px;transform:perspective(500px) rotateX(5deg)}.mock-bar{height:7px;width:40%;border-radius:4px;background:rgba(34,211,197,.45);margin-bottom:13px}.mock-row{display:flex;gap:8px;margin-bottom:8px}.mock-block{height:37px;flex:1;border-radius:4px;background:rgba(132,174,179,.12);border:1px solid rgba(132,174,179,.12)}.mock-block.small{height:23px}.project-content{padding:24px}.project-meta{display:flex;justify-content:space-between;gap:12px;color:var(--teal);font:10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.1em}.project h3{font-size:21px;letter-spacing:-.04em;margin:13px 0 9px}.project p{font-size:13px;color:var(--muted);margin:0 0 18px}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{font:10px 'DM Mono',monospace;color:#a9bec2;padding:6px 9px;border:1px solid var(--line);border-radius:4px}
+    .skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill-group{padding:22px;border:1px solid var(--line);border-radius:9px;background:rgba(14,25,32,.65)}.skill-icon{width:35px;height:35px;border-radius:8px;background:rgba(34,211,197,.1);display:grid;place-items:center;color:var(--teal);font-weight:800;margin-bottom:18px}.skill-group h3{font-size:14px;margin:0 0 12px}.skill-group p{font-size:12px;color:var(--muted);margin:0}.skill-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.skill-list span{font-size:10px;color:#a9bec2;background:#17252c;padding:5px 7px;border-radius:4px}
+    .approach{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:24px;border-top:1px solid rgba(34,211,197,.5);background:linear-gradient(180deg,rgba(17,34,41,.65),transparent)}.step-num{font:11px 'DM Mono',monospace;color:var(--teal)}.step h3{font-size:17px;margin:17px 0 8px}.step p{font-size:12px;color:var(--muted);margin:0}
+    .contact-panel{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center;padding:42px;border:1px solid rgba(34,211,197,.25);border-radius:14px;background:radial-gradient(ellipse at 100% 0%,rgba(34,211,197,.12),transparent 48%),#0d171e}.contact-panel h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.065em;line-height:1.1;margin:12px 0}.contact-panel p{font-size:13px;color:var(--muted);max-width:530px}.contact-links{display:grid;gap:12px}.contact-link{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:7px;font-size:12px}.contact-link:hover{border-color:var(--teal);color:var(--teal)}footer{padding:28px 0;color:#73878d;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px}.mono{font-family:'DM Mono',monospace}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;min-height:auto;padding:75px 0}.hero-card{max-width:480px}.about-grid{gap:30px}.skills-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav-inner{height:66px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 24px 24px;background:#0b1319;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.nav-cta{display:none}.hero{padding:65px 0 75px;gap:38px}h1{font-size:53px}.hero-copy{font-size:15px}.section-head{display:block}.section-intro{margin-top:15px}.about-grid,.project-grid,.contact-panel{grid-template-columns:1fr}.principles{grid-template-columns:1fr 1fr}.skills-grid{grid-template-columns:1fr 1fr}.approach{grid-template-columns:1fr}.contact-panel{padding:27px}.footer-inner{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="ambient"></div><div class="grid-bg"></div>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">REX<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Project</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero" id="home">
+      <div class="reveal">
+        <div class="eyebrow">Software Engineer · Programmer / Analyst III</div>
+        <h1>Building reliable<br>systems that<br><span class="accent">power business.</span></h1>
+        <p class="hero-copy">I'm Rex V. Bogani, a software engineer with experience in .NET Core, C#, PHP, REST APIs, PostgreSQL, MySQL, and enterprise application development.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">Explore my work <span>↘</span></a>
+          <a class="btn btn-outline" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="availability"><span class="dot"></span> Open to meaningful projects and collaborations</div>
+      </div>
+      <aside class="hero-card reveal" aria-label="Developer profile card">
+        <div class="card-top"><span>DEVELOPER PROFILE</span><span>01 / 04</span></div>
+        <div class="monogram">RB</div>
+        <h2>Rex V. Bogani</h2>
+        <p>Software Engineer & Programmer / Analyst III</p>
+        <div class="code-lines">
+          <div><b>const</b> focus = <span>"Business Systems"</span>;</div>
+          <div><b>const</b> stack = <span>["C#", ".NET", "PHP", "SQL"]</span>;</div>
+          <div><b>const</b> mindset = <span>"Secure. Maintainable. Reliable."</span>;</div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">01 — About me</div><h2>Technology with<br>business purpose.</h2></div><p class="section-intro">I bring together application development, thoughtful architecture, and a practical understanding of how businesses operate.</p></div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>I have professional experience in backend and full-stack application development, REST APIs, database-driven systems, enterprise software, and web applications.</p>
+            <p>I focus on maintainable architecture, secure integrations, database design, API development, troubleshooting, and delivering production-ready business solutions.</p>
+            <p>My experience includes .NET Core 8, ASP.NET Core, C#, PHP 8+, JavaScript, PostgreSQL, MySQL, Microsoft Azure services, and Git.</p>
+          </div>
+          <div class="principles reveal">
+            <div class="principle"><strong>Clean architecture</strong><span>Organized, maintainable application structure.</span></div>
+            <div class="principle"><strong>Business-first thinking</strong><span>Features built around real workflows.</span></div>
+            <div class="principle"><strong>Reliable foundations</strong><span>Thoughtful APIs, data, and validation.</span></div>
+            <div class="principle"><strong>Continuous improvement</strong><span>Iterative delivery, testing, and refinement.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">02 — Experience</div><h2>Enterprise software.<br>Real-world delivery.</h2></div><p class="section-intro">Professional experience across payroll, enterprise applications, ERP systems, insurance, and web development.</p></div>
+        <div class="approach">
+          <div class="step reveal"><div class="step-num">JUNE 2025 — JUNE 2026</div><h3>Programmer / Analyst III</h3><p><strong>Vertere Global Solutions</strong><br>Enterprise engagement supporting RCBC operations. Developed digital payroll services and REST APIs with .NET Core 8, ASP.NET Core, C#, and PostgreSQL.</p></div>
+          <div class="step reveal"><div class="step-num">FEB 2023 — AUG 2024</div><h3>Software Engineer</h3><p><strong>Tech Mahindra</strong><br>Developed enterprise applications and backend services, integrated REST APIs, worked with SQL databases, and implemented enhancements and fixes.</p></div>
+          <div class="step reveal"><div class="step-num">JUL 2019 — JAN 2023</div><h3>Software Engineer</h3><p><strong>Sto. Niño de Cebu Finance Corp.</strong><br>Maintained web applications, ERP Master File modules and reports, automated tests, and front-end and back-end components using the Waterfall SDLC.</p></div>
+        </div>
+        <div class="principles reveal" style="margin-top:16px;grid-template-columns:1fr">
+          <div class="principle"><strong>Education — 2015–2019</strong><span>Bachelor of Science in Information Technology, Benedicto College, Mandaue, Cebu.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">03 — Selected work</div><h2>Projects built to<br>solve real problems.</h2></div><p class="section-intro">Independent full-stack work spanning travel operations, booking, payments, and B2B services.</p></div>
+        <div class="project-grid">
+          <article class="project reveal">
+            <div class="project-visual"><div class="visual-label">TRAVEL / B2B / PWA</div><div class="mock-window"><div class="mock-bar"></div><div class="mock-row"><div class="mock-block"></div><div class="mock-block"></div><div class="mock-block"></div></div><div class="mock-row"><div class="mock-block small"></div><div class="mock-block small"></div></div></div></div>
+            <div class="project-content"><div class="project-meta"><span>Independent full-stack project</span><span>Production web application</span></div><h3>Azer Travel & Tours</h3><p>A travel management and booking platform for tours, visas, invoices, payments, and B2B operations, with customer booking flows and admin management modules.</p><div class="tags"><span class="tag">PHP 8+</span><span class="tag">MySQL 8+</span><span class="tag">PDO</span><span class="tag">Bootstrap 5</span><span class="tag">JavaScript</span><span class="tag">PWA</span></div></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-visual"><div class="visual-label">SECURE PAYMENTS / APIs</div><div class="mock-window"><div class="mock-bar"></div><div class="mock-row"><div class="mock-block"></div><div class="mock-block"></div></div><div class="mock-row"><div class="mock-block small"></div><div class="mock-block small"></div><div class="mock-block small"></div></div></div></div>
+            <div class="project-content"><div class="project-meta"><span>Architecture & integrations</span><span>Security focused</span></div><h3>Booking Platform Capabilities</h3><p>PayMongo and PayPal checkout and webhook flows, secure payment validation, authentication, RBAC, CSRF protection, B2B partner pricing, offline support, and service workers.</p><div class="tags"><span class="tag">PayMongo</span><span class="tag">PayPal</span><span class="tag">RBAC</span><span class="tag">CSRF</span><span class="tag">JWT</span><span class="tag">Clean Architecture</span></div></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-visual"><div class="visual-label">HRIS / BUSINESS OPERATIONS</div><div class="mock-window"><div class="mock-bar"></div><div class="mock-row"><div class="mock-block"></div><div class="mock-block"></div><div class="mock-block"></div></div><div class="mock-row"><div class="mock-block small"></div><div class="mock-block small"></div></div></div></div>
+            <div class="project-content"><div class="project-meta"><span>Human resources</span><span>Web application</span></div><h3>Azer Travel & Tours HRIS</h3><p>A human resource information system for employee records, timekeeping, payroll workflows, and structured HR operations through a web interface and application APIs.</p><div class="tags"><span class="tag">ASP.NET Core</span><span class="tag">C#</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">JWT</span></div></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-visual"><div class="visual-label">TRAVEL / CUSTOMER EXPERIENCE</div><div class="mock-window"><div class="mock-bar"></div><div class="mock-row"><div class="mock-block"></div><div class="mock-block"></div></div><div class="mock-row"><div class="mock-block small"></div><div class="mock-block small"></div></div></div></div>
+            <div class="project-content"><div class="project-meta"><span>Travel technology</span><span>Website & management platform</span></div><h3>Psalm 91 Travel & Tours</h3><p>A travel agency website and management platform with public travel packages, customer inquiries, administration tools, supplier workflows, invoicing, and online payment integration planning.</p><div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">PayMongo</span></div></div>
+          </article>
+        </div>
+        <p class="mono" style="font-size:10px;color:#71868d;margin-top:18px">Project descriptions summarize development work and planned capabilities; selected implementation details may vary by release.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">04 — Technical toolkit</div><h2>Tools for the<br>whole stack.</h2></div><p class="section-intro">A practical combination of backend, frontend, data, cloud, and engineering technologies for end-to-end applications.</p></div>
+        <div class="skills-grid">
+          <div class="skill-group reveal"><div class="skill-icon">⌘</div><h3>Backend & APIs</h3><p>APIs and server-side application logic.</p><div class="skill-list"><span>C#</span><span>.NET 8 / ASP.NET Core</span><span>PHP 8+</span><span>REST APIs</span></div></div>
+          <div class="skill-group reveal"><div class="skill-icon">◈</div><h3>Frontend development</h3><p>Responsive, maintainable interfaces.</p><div class="skill-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span></div></div>
+          <div class="skill-group reveal"><div class="skill-icon">▤</div><h3>Data & persistence</h3><p>Relational modeling and storage.</p><div class="skill-list"><span>PostgreSQL</span><span>MySQL 8+</span><span>MSSQL</span><span>Database design</span></div></div>
+          <div class="skill-group reveal"><div class="skill-icon">↗</div><h3>Engineering & security</h3><p>Maintainable systems and secure delivery.</p><div class="skill-list"><span>Clean Architecture</span><span>SOLID</span><span>JWT</span><span>Git</span><span>Postman</span><span>Azure</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="kicker">05 — How I work</div><h2>Thoughtful process.<br>Useful outcomes.</h2></div><p class="section-intro">Good software starts with understanding the problem and continues with deliberate implementation.</p></div>
+        <div class="approach">
+          <div class="step reveal"><div class="step-num">STEP 01 / DISCOVER</div><h3>Understand the workflow</h3><p>Clarify goals, users, business rules, and the real problem the software needs to solve.</p></div>
+          <div class="step reveal"><div class="step-num">STEP 02 / ENGINEER</div><h3>Design and build</h3><p>Shape the data, APIs, architecture, and interface into a coherent application.</p></div>
+          <div class="step reveal"><div class="step-num">STEP 03 / REFINE</div><h3>Test and improve</h3><p>Validate important flows, address edge cases, and prepare the solution for deployment.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <div><div class="kicker">06 — Contact</div><h2>Have a project<br>in mind?</h2><p>I'm interested in backend systems, enterprise applications, API development, and production-ready web solutions. Let's discuss how I can help.</p><a class="btn btn-primary" href="mailto:rex.bogani91@gmail.com?subject=Project%20inquiry">Start a conversation <span>↗</span></a></div>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:rex.bogani91@gmail.com"><span>Email</span><span>rex.bogani91@gmail.com ↗</span></a>
+            <a class="contact-link" href="https://rexbogani123.github.io/My-Portfolio-/" target="_blank" rel="noreferrer"><span>Portfolio</span><span>Visit website ↗</span></a>
+            <a class="contact-link" href="tel:+639456850450"><span>Phone</span><span>09456850450</span></a>
+            <div class="contact-link"><span>Location</span><span>Philippines</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Rex V. Bogani. Built with purpose.</span><span class="mono">SOFTWARE ENGINEER · PROGRAMMER / ANALYST III</span></div></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰';});
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
