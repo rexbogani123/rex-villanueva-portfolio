@@ -15,7 +15,7 @@ A responsive, single-page personal portfolio using plain HTML, CSS, and JavaScri
 - Use VS Code Live Server.
 
 ## Content
-The portfolio is based on Rex Bogani's CV and includes his work experience, education, technical skills, and selected Azer Travel & Tours project.
+The portfolio is based on Rex Bogani's CV and includes his work experience, education, technical skills, and selected projects including travel, HRIS, water-refilling operations, and point-of-sale systems.
 
 ## Optional Turnstile contact API
 The public portfolio currently uses direct email, Messenger, and phone links; it does not display a contact form. An optional Cloudflare Worker API is included in case a Turnstile-protected form is added later. It verifies tokens server-side and can send email through Resend. The Turnstile secret and Resend API key stay on the Worker and must never be committed.
